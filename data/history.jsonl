@@ -1,0 +1,7 @@
+{"date":"2026-08-27","type":"added","note":"首版收录：硅基流动 SiliconFlow（免费模型 + 新用户额度）","id":"siliconflow","evidenceUrl":"https://siliconflow.cn/pricing"}
+{"date":"2026-08-27","type":"added","note":"首版收录：智谱 BigModel（GLM 系列永久免费模型）","id":"zhipu-bigmodel","evidenceUrl":"https://open.bigmodel.cn/pricing"}
+{"date":"2026-08-27","type":"added","note":"首版收录：阿里云百炼（新用户免费额度 + 兼容 OpenAI）","id":"aliyun-bailian","evidenceUrl":"https://help.aliyun.com/zh/model-studio/new-free-quota"}
+{"date":"2026-08-27","type":"added","note":"首版收录：火山方舟（Doubao 系列免费额度）","id":"volcanork","evidenceUrl":"https://www.volcengine.com/docs/82379/1544106"}
+{"date":"2026-08-27","type":"added","note":"首版收录：Google Gemini API（免费层，无需绑卡）","id":"google-gemini","evidenceUrl":"https://ai.google.dev/gemini-api/docs/pricing"}
+{"date":"2026-08-27","type":"added","note":"首版收录：Groq（高速推理免费层，OpenAI 兼容）","id":"groq","evidenceUrl":"https://console.groq.com/home"}
+{"date":"2026-08-27","type":"added","note":"首版收录：Cloudflare Workers AI（Free 计划 50+ 开源模型）","id":"cloudflare-workers-ai","evidenceUrl":"https://developers.cloudflare.com/workers-ai/platform/limits/"}

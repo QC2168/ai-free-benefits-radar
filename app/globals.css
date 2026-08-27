@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-canvas text-ink antialiased;
+}
+
+a {
+  @apply text-brand-600 hover:text-brand-700;
+}
+
+/* 状态徽章统一风格 */
+.badge {
+  @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-medium;
+}
+.badge-verified { @apply bg-emerald-50 text-emerald-700; }
+.badge-review   { @apply bg-amber-50 text-amber-700; }
+.badge-ending   { @apply bg-orange-50 text-orange-700; }
+.badge-ended    { @apply bg-gray-100 text-gray-500; }
+.badge-card     { @apply bg-rose-50 text-rose-700; }
+.badge-nocard   { @apply bg-emerald-50 text-emerald-700; }
+
+.container-page {
+  @apply mx-auto max-w-6xl px-4 sm:px-6 lg:px-8;
+}

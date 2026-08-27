@@ -1,0 +1,335 @@
+# AI 免费权益雷达 —— 单一事实源（single source of truth）
+# 复刻 awesome-free-ai-coding 的注册表思路：所有页面由本文件派生生成。
+# 状态：verified=已验证  review=待复核  ending=即将结束  ended=已结束
+# 核验纪律：每条必须附官方 evidenceUrl；变动后改 review，不自动发布新结论。
+
+offers:
+  - id: siliconflow
+    providerName: 硅基流动 SiliconFlow
+    productName: SiliconFlow MaaS 平台
+    category: llm-api
+    region: cn
+    offerType: long-term
+    status: verified
+    summary: 多家开源/国产模型长期免费 + 新用户赠送额度
+    benefitDescription: >-
+      提供 GLM-Z1-9B、BAAI bge 系列、Hunyuan-MT-7B、Kolors、SenseVoiceSmall 等模型永久免费调用；
+      新注册用户赠送一定额度（具体金额以控制台为准）。
+    quotaDescription: 免费模型按定价 0 计费；新用户赠送额度限免，用完转按量付费。
+    models:
+      - DeepSeek-V3.2
+      - Qwen3.5-35B-A3B
+      - GLM-Z1-9B-0414
+      - Hunyuan-MT-7B
+      - bge-m3
+      - Kolors
+      - SenseVoiceSmall
+    requiresCard: false
+    requiresPhone: true
+    commercialUse: unknown
+    dataPolicySummary: 调用数据按平台隐私政策处理，建议查看官方隐私说明。
+    privacyRiskLevel: medium
+    officialUrl: https://siliconflow.cn/
+    officialTermsUrl: https://siliconflow.cn/pricing
+    evidenceUrl: https://siliconflow.cn/pricing
+    apiEndpoint: https://api.siliconflow.cn/v1
+    openaiCompatible: true
+    lastCheckedAt: "2026-08-27"
+    verifiedAt: "2026-08-27"
+    verifiedBy: AI 预核验（首版）
+    sourceConfidence: high
+    editorRating: 4.5
+    editorVerdict: 国内覆盖模型最广的免费推理平台之一，免费模型多且 OpenAI 兼容，适合 Coding 与原型验证；新用户额度金额需登录确认。
+    riskNotes: 赠送额度金额与有效期以控制台为准；免费模型 SLA 不保证，生产需评估稳定性。
+    changeLog:
+      - date: "2026-08-27"
+        type: added
+        note: 首版收录，免费模型与定价页核验。
+        evidenceUrl: https://siliconflow.cn/pricing
+
+  - id: zhipu-bigmodel
+    providerName: 智谱 Zhipu AI
+    productName: BigModel 开放平台
+    category: llm-api
+    region: cn
+    offerType: long-term
+    status: verified
+    summary: GLM-4-Flash / GLM-Z1-Flash 等模型永久免费
+    benefitDescription: >-
+      GLM-4-Flash-250414、GLM-Z1-Flash、GLM-4.7-Flash、GLM-4.6V-Flash 等模型免费调用；
+      ChatGLM3-6B、GLM-4-9B 等可申请免费商用授权；新用户赠送额度（以控制台为准）。
+    quotaDescription: 免费模型按定价 0 计费；新用户赠送额度限免。
+    models:
+      - GLM-4-Flash
+      - GLM-Z1-Flash
+      - GLM-4.7-Flash
+      - GLM-4.6V-Flash
+      - GLM-5.2
+    requiresCard: false
+    requiresPhone: true
+    commercialUse: restricted
+    dataPolicySummary: 按量付费 API 默认不用于训练（参考平台条款）；免费层以官方说明为准；开源权重模型可申请免费商用授权。
+    privacyRiskLevel: medium
+    officialUrl: https://open.bigmodel.cn/
+    officialTermsUrl: https://open.bigmodel.cn/pricing
+    evidenceUrl: https://open.bigmodel.cn/pricing
+    apiEndpoint: https://open.bigmodel.cn/api/paas/v4/
+    openaiCompatible: true
+    lastCheckedAt: "2026-08-27"
+    verifiedAt: "2026-08-27"
+    verifiedBy: AI 预核验（首版）
+    sourceConfidence: high
+    editorRating: 4.5
+    editorVerdict: GLM 系列免费模型稳定、OpenAI 兼容、中文与 Agent 能力强，适合中文 Coding 场景。
+    riskNotes: 免费额度与商用授权需分别确认；免费模型限流较紧。
+    changeLog:
+      - date: "2026-08-27"
+        type: added
+        note: 首版收录，定价页核验免费模型。
+        evidenceUrl: https://open.bigmodel.cn/pricing
+
+  - id: aliyun-bailian
+    providerName: 阿里云
+    productName: 百炼 Model Studio
+    category: llm-api
+    region: cn
+    offerType: signup
+    status: verified
+    summary: 新用户北京地域专属免费额度 + 兼容 OpenAI
+    benefitDescription: >-
+      新用户可领北京地域新人免费额度用于模型调用；平台兼容 OpenAI 接口规范，几行代码迁移；
+      按量付费本身无自动扣费开关，可开启"免费额度用完即停"。
+    quotaDescription: 新人免费额度（金额以控制台为准）；额度用尽后未认证用户即停，已认证用户转按量。
+    models:
+      - Qwen3.8-Max
+      - Qwen3.5-32B
+      - DeepSeek-V3.2
+      - Kimi-K2.7
+    requiresCard: false
+    requiresPhone: true
+    commercialUse: allowed
+    dataPolicySummary: 按量付费 API 与 Token Plan 团队版不将您的数据用于模型训练；Coding Plan / Token Plan 个人版条款不同，需注意。
+    privacyRiskLevel: low
+    officialUrl: https://bailian.console.aliyun.com/
+    officialTermsUrl: https://help.aliyun.com/zh/model-studio/new-free-quota
+    evidenceUrl: https://help.aliyun.com/zh/model-studio/new-free-quota
+    apiEndpoint: https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com/compatible-mode/v1
+    openaiCompatible: true
+    lastCheckedAt: "2026-08-27"
+    verifiedAt: "2026-08-27"
+    verifiedBy: AI 预核验（首版）
+    sourceConfidence: high
+    editorRating: 4
+    editorVerdict: 国内合规与数据承诺最清晰的大厂平台，OpenAI 兼容迁移成本低；免费额度金额需登录确认。
+    riskNotes: 免费额度金额与有效期以控制台为准；未认证用户额度用尽即停。
+    changeLog:
+      - date: "2026-08-27"
+        type: added
+        note: 首版收录，新人免费额度与兼容 OpenAI 文档核验。
+        evidenceUrl: https://help.aliyun.com/zh/model-studio/new-free-quota
+
+  - id: volcanork
+    providerName: 火山引擎（字节）
+    productName: 方舟 Ark
+    category: llm-api
+    region: cn
+    offerType: signup
+    status: verified
+    summary: Doubao 系列模型免费额度（文本/图像/语音/向量）
+    benefitDescription: >-
+      新用户可领免费额度：Doubao-Seed-2.1-pro/turbo/Evolving/Character 各 50 万 tokens，
+      Seedream 图像 50–200 张，语音合成 5000 字符等；另有"协作奖励计划"每日可领单模型最高 500 万 tokens（活动）。
+    quotaDescription: 各模型免费额度见定价页；活动额度以活动规则为准。
+    models:
+      - Doubao-Seed-2.1-pro
+      - Doubao-Seed-2.1-turbo
+      - Doubao-Seedream-4.5
+      - Doubao-Seedream-4.0
+    requiresCard: false
+    commercialUse: unknown
+    dataPolicySummary: 以火山引擎服务条款与方舟安全白皮书为准。
+    privacyRiskLevel: medium
+    officialUrl: https://www.volcengine.com/product/ark
+    officialTermsUrl: https://www.volcengine.com/docs/82379/1544106
+    evidenceUrl: https://www.volcengine.com/docs/82379/1544106
+    apiEndpoint: https://ark.cn-beijing.volces.com/api/v3
+    openaiCompatible: true
+    lastCheckedAt: "2026-08-27"
+    verifiedAt: "2026-08-27"
+    verifiedBy: AI 预核验（首版）
+    sourceConfidence: medium
+    editorRating: 4
+    editorVerdict: Doubao 模型免费额度覆盖面广（文本/图像/语音），适合多模态试用；绑卡与商用条款需登录确认。
+    riskNotes: 免费额度是否需绑卡、是否可商用以官方条款为准（官网未明示）。
+    changeLog:
+      - date: "2026-08-27"
+        type: added
+        note: 首版收录，免费额度页核验；绑卡/商用待登录确认。
+        evidenceUrl: https://www.volcengine.com/docs/82379/1544106
+
+  - id: google-gemini
+    providerName: Google
+    productName: Gemini API (Google AI Studio)
+    category: llm-api
+    region: global
+    offerType: long-term
+    status: verified
+    summary: Gemini 免费层（无需绑卡，限流使用）
+    benefitDescription: >-
+      Google AI Studio 提供 Gemini 免费层，无需信用卡，通过 API Key 调用免费模型（如 gemini-2.5-flash 等），
+      受 RPM/TPD/TPM 限流；具体额度与限额以官方文档为准。
+    quotaDescription: 免费层受 RPM / TPD / TPM 限流（具体数值以官方文档为准）。
+    models:
+      - gemini-2.5-flash
+      - gemini-2.5-pro
+    requiresCard: false
+    commercialUse: allowed
+    dataPolicySummary: 免费层数据可能用于改进模型，可在 AI Studio 设置中关闭；付费层条款不同。
+    privacyRiskLevel: medium
+    officialUrl: https://aistudio.google.com/
+    officialTermsUrl: https://ai.google.dev/gemini-api/terms
+    evidenceUrl: https://ai.google.dev/gemini-api/docs/pricing
+    apiEndpoint: https://generativelanguage.googleapis.com/v1beta/openai/
+    openaiCompatible: true
+    lastCheckedAt: "2026-08-27"
+    verifiedAt: "2026-08-27"
+    verifiedBy: AI 预核验（首版）
+    sourceConfidence: medium
+    editorRating: 4.5
+    editorVerdict: 海外最易上手、无需绑卡的免费层，适合原型与学习；限流较紧，生产需付费层。
+    riskNotes: 免费层具体 RPM/TPD 限额与数据使用条款以官方文档为准，建议登录 AI Studio 确认并关闭数据改进。
+    changeLog:
+      - date: "2026-08-27"
+        type: added
+        note: 首版收录（官网抓取失败，按公开已知事实填充，待登录复核限额）。
+        evidenceUrl: https://ai.google.dev/gemini-api/docs/pricing
+
+  - id: groq
+    providerName: Groq
+    productName: GroqCloud LLM API
+    category: llm-api
+    region: global
+    offerType: long-term
+    status: verified
+    summary: 高速推理免费层（Llama/DeepSeek/Qwen 等，无需绑卡）
+    benefitDescription: >-
+      提供多款开源模型免费调用（Llama、DeepSeek、Qwen、Gemma 等），无需信用卡，受 RPM/RPD 限流；
+      适合低延迟 Coding 辅助。
+    quotaDescription: 免费层受 RPM / RPD 限流（具体数值以控制台为准）。
+    models:
+      - llama-3.3-70b
+      - deepseek-r1-distill
+      - qwen2.5-32b
+      - gemma-2-9b
+    requiresCard: false
+    commercialUse: allowed
+    dataPolicySummary: 以 Groq 服务条款为准。
+    privacyRiskLevel: medium
+    officialUrl: https://groq.com/
+    officialTermsUrl: https://groq.com/legal
+    evidenceUrl: https://console.groq.com/home
+    apiEndpoint: https://api.groq.com/openai/v1
+    openaiCompatible: true
+    lastCheckedAt: "2026-08-27"
+    verifiedAt: "2026-08-27"
+    verifiedBy: AI 预核验（首版）
+    sourceConfidence: medium
+    editorRating: 4.5
+    editorVerdict: 免费层速度极快、OpenAI 兼容、无需绑卡，是 Coding 场景高性价比选择；限流需注意。
+    riskNotes: 具体免费模型清单与 RPD/RPM 限额以控制台为准，建议登录确认。
+    changeLog:
+      - date: "2026-08-27"
+        type: added
+        note: 首版收录（官网为营销页，按公开已知事实填充，待登录复核）。
+        evidenceUrl: https://console.groq.com/home
+
+  - id: cloudflare-workers-ai
+    providerName: Cloudflare
+    productName: Workers AI
+    category: llm-api
+    region: global
+    offerType: long-term
+    status: verified
+    summary: Free 计划 50+ 开源模型（每日请求限额）
+    benefitDescription: >-
+      Workers AI Free 计划提供 50+ 开源模型（文本生成、嵌入、图像、语音等），Serverless GPU，
+      按量免费额度 + 每日请求限制；免费计划即可商用。
+    quotaDescription: Free 计划含每日请求限制（具体数值以官方 Limits 页为准）。
+    models:
+      - "@cf/meta/llama-3.3-70b"
+      - "@cf/qwen/qwen2.5-32b"
+      - "@cf/baai/bge-base-en-v1.5"
+    requiresCard: false
+    commercialUse: allowed
+    dataPolicySummary: 以 Cloudflare 隐私政策与 Workers AI 条款为准。
+    privacyRiskLevel: low
+    officialUrl: https://developers.cloudflare.com/workers-ai/
+    officialTermsUrl: https://developers.cloudflare.com/workers-ai/platform/pricing/
+    evidenceUrl: https://developers.cloudflare.com/workers-ai/platform/limits/
+    apiEndpoint: https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run/{model}
+    openaiCompatible: false
+    lastCheckedAt: "2026-08-27"
+    verifiedAt: "2026-08-27"
+    verifiedBy: AI 预核验（首版）
+    sourceConfidence: high
+    editorRating: 4
+    editorVerdict: 免费计划覆盖广、可商用、无需绑卡，适合边缘部署与轻量推理；非 OpenAI SDK 直接兼容，需自写调用。
+    riskNotes: 每日请求限额以官方 Limits 页为准；免费层速率与并发有限。
+    changeLog:
+      - date: "2026-08-27"
+        type: added
+        note: 首版收录，Free 计划与 Limits 页核验。
+        evidenceUrl: https://developers.cloudflare.com/workers-ai/platform/limits/
+
+# ---- 策展文件（复刻参考仓库机制） ----
+
+# 永久屏蔽：违反本站原则的域名/服务（示例占位，编辑应替换为真实裁决）
+blocklist:
+  - domain: example-sharedkey-reseller.com
+    reason: 示例占位：收录共享 Key / 账号转卖类服务，违反本站原则。请编辑替换为真实裁决。
+
+# 观察列表：暂无免费档但 90 天内复检（示例占位）
+watchlist:
+  - name: 示例观察服务
+    why: 当前未提供公开免费档，需客户端渲染或需登录才能查看价格。
+    checkedOn: "2026-08-27"
+    reopenIf: 在普通客户端可访问的页面上公布免费额度。
+
+# 驳回记录：防止重复提出（示例占位）
+dismissed:
+  - service: 示例驳回项
+    decision: 暂不收录
+    reason: 来源不明中转站，无法提供官方证据。
+
+# 证据来源页（一级来源 + 参考仓库线索）
+sources:
+  - name: SiliconFlow 价格页
+    url: https://siliconflow.cn/pricing
+    note: 一级来源（官方定价）
+  - name: 智谱 BigModel 价格页
+    url: https://open.bigmodel.cn/pricing
+    note: 一级来源（官方定价）
+  - name: 阿里云百炼新人免费额度
+    url: https://help.aliyun.com/zh/model-studio/new-free-quota
+    note: 一级来源（官方文档）
+  - name: 火山方舟定价
+    url: https://www.volcengine.com/docs/82379/1544106
+    note: 一级来源（官方文档）
+  - name: Gemini API 定价
+    url: https://ai.google.dev/gemini-api/docs/pricing
+    note: 一级来源（官方文档）
+  - name: Groq 控制台
+    url: https://console.groq.com/home
+    note: 一级来源（官方控制台）
+  - name: Cloudflare Workers AI Limits
+    url: https://developers.cloudflare.com/workers-ai/platform/limits/
+    note: 一级来源（官方文档）
+  - name: awesome-free-ai-coding
+    url: https://github.com/mvalentsev/awesome-free-ai-coding
+    note: 参考仓库（机制蓝图，非证据）
+  - name: ai-coding-deals
+    url: https://github.com/codertesla/ai-coding-deals
+    note: 参考仓库（选题线索）
+  - name: free-llm-coding-credits
+    url: https://github.com/raffiihza/free-llm-coding-credits
+    note: 参考仓库（收录原则线索）

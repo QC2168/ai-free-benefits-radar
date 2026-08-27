@@ -1,0 +1,75 @@
+name: CI — 校验 / 构建 / 探测
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    # 每周一 04:17 UTC 自动探测官方页面
+    - cron: "17 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: 一致性校验
+        run: npm run validate
+      - name: 构建（含 feed.xml 预生成）
+        run: npm run build
+      - name: 上传静态产物
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: out
+
+  deploy:
+    needs: build
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: 部署到 GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+  probe:
+    runs-on: ubuntu-latest
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: 探测官方页面
+        run: npm run probe
+      - name: 提交探测结果
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "bot@ai-free-radar.example.com"
+          if [[ -n "$(git status --porcelain data/)" ]]; then
+            git add data/
+            git commit -m "chore(probe): 自动探测更新 $(date +%F)"
+            git push
+          else
+            echo "无变化，跳过提交"
+          fi

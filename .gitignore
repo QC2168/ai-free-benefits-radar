@@ -1,0 +1,7 @@
+node_modules/
+.next/
+out/
+.env*.local
+*.log
+data/.probe-cache.json
+.DS_Store
