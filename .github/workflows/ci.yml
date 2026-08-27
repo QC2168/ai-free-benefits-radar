@@ -2,7 +2,7 @@ name: CI — 校验 / 构建 / 探测
 
 on:
   push:
-    branches: [main]
+    branches: [master]
   schedule:
     # 每周一 04:17 UTC 自动探测官方页面
     - cron: "17 4 * * 1"
