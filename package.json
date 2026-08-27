@@ -5,6 +5,7 @@
   "description": "AI 免费权益雷达 — 官方来源优先、人工审核发布的 AI 免费权益比较站",
   "scripts": {
     "dev": "next dev",
+    "prebuild": "node scripts/build-extras.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "next lint",

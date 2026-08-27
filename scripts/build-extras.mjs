@@ -1,11 +1,11 @@
 // 预构建脚本：从注册表 + history.jsonl 生成 public/feed.xml（Atom）。
-// 在 next build 之前运行（package.json 的 prebuild），next 会将 public/ 复制到 out/。
+// 作为 package.json 的 prebuild 在 next build 之前运行，next 会将 public/ 复制到 out/。
 import fs from "node:fs";
 import path from "node:path";
 import yaml from "js-yaml";
 
 const ROOT = process.cwd();
-const SITE_URL = "https://ai-free-radar.example.com";
+const SITE_URL = "https://qc2168.github.io/ai-free-benefits-radar";
 
 function readRegistry() {
   const raw = fs.readFileSync(path.join(ROOT, "data", "registry.yaml"), "utf8");
