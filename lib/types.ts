@@ -4,6 +4,10 @@
 export type Status = "verified" | "review" | "ending" | "ended";
 // verified=已验证  review=待复核  ending=即将结束  ended=已结束
 
+// 小白省心度：编辑手标（明确是编辑判断，不是官方事实）。
+// recommended=省心首选（推荐）  caution=谨慎使用  avoid=先别碰
+export type BeginnerTier = "recommended" | "caution" | "avoid";
+
 export type OfferType =
   | "long-term" // 长期免费
   | "signup" // 注册赠送
@@ -73,6 +77,8 @@ export interface Offer {
   sourceConfidence: SourceConfidence;
   editorRating?: number; // 1-5，仅编辑判断
   editorVerdict?: string; // 编辑推荐结论
+  beginnerTier?: BeginnerTier; // 小白省心度：编辑手标
+  beginnerReason?: string; // 一句话小白视角理由（编辑判断）
   riskNotes?: string; // 风险提示
   changeLog: ChangeEntry[];
 }
@@ -113,6 +119,11 @@ export const STATUS_LABEL: Record<Status, string> = {
   review: "待复核",
   ending: "即将结束",
   ended: "已结束"
+};
+export const BEGINNER_TIER_LABEL: Record<BeginnerTier, string> = {
+  recommended: "省心首选",
+  caution: "谨慎",
+  avoid: "先别碰"
 };
 export const OFFERTYPE_LABEL: Record<OfferType, string> = {
   "long-term": "长期免费",

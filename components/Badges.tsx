@@ -62,3 +62,25 @@ export function OfferCard({ offer }: { offer: Offer }) {
     </Link>
   );
 }
+
+// 首页「小白省心首选」专用卡片：极简、可溯源，v1 只露推荐项。
+export function BeginnerCard({ offer }: { offer: Offer }) {
+  return (
+    <div className="flex flex-col rounded-xl border border-brand-200 bg-brand-50/50 p-4">
+      <span className="badge bg-emerald-500 text-white">✅ 省心首选</span>
+      <h3 className="mt-2 font-semibold text-ink">{offer.productName}</h3>
+      <p className="mt-1 text-sm text-ink-soft">{offer.beginnerReason}</p>
+      <div className="mt-3 flex flex-wrap gap-1.5">
+        {!offer.requiresCard && <span className="badge border border-emerald-200 bg-white text-emerald-700">不绑卡</span>}
+        {offer.openaiCompatible && <span className="badge border border-brand-200 bg-white text-brand-700">OpenAI 兼容</span>}
+        {offer.status === "verified" && <span className="badge border border-gray-200 bg-white text-gray-600">已验证</span>}
+      </div>
+      <Link
+        href={`/offers/${offer.id}`}
+        className="mt-3 inline-block w-fit rounded-md bg-brand-600 px-3 py-1.5 text-sm text-white hover:bg-brand-700"
+      >
+        看详情 →
+      </Link>
+    </div>
+  );
+}

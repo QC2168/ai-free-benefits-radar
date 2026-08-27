@@ -66,6 +66,7 @@ export interface HomeSections {
   recentlyChanged: Offer[];
   popular: Offer[];
   noCardActive: Offer[]; // 30 秒可达：无需绑卡 + 当前有效
+  beginnerPicks: Offer[]; // 小白省心首选（编辑手标 recommended）
 }
 
 export function getHomeSections(): HomeSections {
@@ -85,7 +86,8 @@ export function getHomeSections(): HomeSections {
     endingSoon: endingSoon.slice(0, 6),
     recentlyChanged: sortedByDate.slice(0, 6),
     popular: [...active].sort((a, b) => (b.editorRating ?? 0) - (a.editorRating ?? 0)).slice(0, 6),
-    noCardActive
+    noCardActive,
+    beginnerPicks: active.filter((o) => o.beginnerTier === "recommended")
   };
 }
 

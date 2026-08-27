@@ -40,6 +40,8 @@ offers:
     sourceConfidence: high
     editorRating: 4.5
     editorVerdict: 国内覆盖模型最广的免费推理平台之一，免费模型多且 OpenAI 兼容，适合 Coding 与原型验证；新用户额度金额需登录确认。
+    beginnerTier: recommended
+    beginnerReason: 国内模型最全，手机验证就能试，聊天、写代码都能用。
     riskNotes: 赠送额度金额与有效期以控制台为准；免费模型 SLA 不保证，生产需评估稳定性。
     changeLog:
       - date: "2026-08-27"
@@ -81,6 +83,8 @@ offers:
     sourceConfidence: high
     editorRating: 4.5
     editorVerdict: GLM 系列免费模型稳定、OpenAI 兼容、中文与 Agent 能力强，适合中文 Coding 场景。
+    beginnerTier: recommended
+    beginnerReason: GLM 模型永久免费、中文强，OpenAI 兼容，搬代码最快。
     riskNotes: 免费额度与商用授权需分别确认；免费模型限流较紧。
     changeLog:
       - date: "2026-08-27"
@@ -121,6 +125,8 @@ offers:
     sourceConfidence: high
     editorRating: 4
     editorVerdict: 国内合规与数据承诺最清晰的大厂平台，OpenAI 兼容迁移成本低；免费额度金额需登录确认。
+    beginnerTier: recommended
+    beginnerReason: 大厂最稳，数据承诺清晰、能商用，新手最安心。
     riskNotes: 免费额度金额与有效期以控制台为准；未认证用户额度用尽即停。
     changeLog:
       - date: "2026-08-27"

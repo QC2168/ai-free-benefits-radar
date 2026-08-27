@@ -56,6 +56,9 @@ export default async function OfferDetail({ params }: { params: Promise<{ id: st
         </div>
 
         <div className="mt-3">
+          {o.beginnerTier === "recommended" && (
+            <span className="badge bg-emerald-500 text-white">✅ 省心首选</span>
+          )}
           <OfferTags offer={o} />
         </div>
 

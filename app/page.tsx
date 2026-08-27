@@ -1,15 +1,15 @@
 import Link from "next/link";
 import { getHomeSections } from "@/lib/data";
-import { OfferCard } from "@/components/Badges";
-import { CATEGORY_LABEL, type Category } from "@/lib/types";
+import { BeginnerCard, OfferCard } from "@/components/Badges";
+import { type Category } from "@/lib/types";
 
-const CATEGORIES: { key: Category; href: string; desc: string }[] = [
-  { key: "llm-api", href: "/offers?category=llm-api", desc: "LLM / 推理 API" },
-  { key: "coding-agent", href: "/offers?category=coding-agent", desc: "AI Coding 工具" },
-  { key: "image", href: "/offers?category=image", desc: "图像生成" },
-  { key: "audio", href: "/offers?category=audio", desc: "语音 / TTS" },
-  { key: "vector", href: "/offers?category=vector", desc: "向量 / 嵌入" },
-  { key: "cloud", href: "/offers?category=cloud", desc: "云平台额度" }
+const CATEGORIES: { key: Category; href: string; emoji: string; label: string; desc: string }[] = [
+  { key: "llm-api", href: "/offers?category=llm-api", emoji: "💬", label: "聊天 / 写代码", desc: "对话、写代码用的 AI 模型接口" },
+  { key: "coding-agent", href: "/offers?category=coding-agent", emoji: "🛠️", label: "AI 写代码工具", desc: "帮你自动写代码的助手" },
+  { key: "image", href: "/offers?category=image", emoji: "🎨", label: "画图", desc: "文生图、图像生成" },
+  { key: "audio", href: "/offers?category=audio", emoji: "🔊", label: "语音 / 配音", desc: "语音识别、合成、配音" },
+  { key: "vector", href: "/offers?category=vector", emoji: "🔎", label: "向量检索", desc: "嵌入、知识库检索" },
+  { key: "cloud", href: "/offers?category=cloud", emoji: "☁️", label: "云额度", desc: "云平台免费额度" }
 ];
 
 export default function HomePage() {
@@ -23,6 +23,24 @@ export default function HomePage() {
         权益与价格可能随时变动，<b>一切以官方页面为准</b>。本站只收录官方可验证权益，不收录共享 Key、
         账号转卖、破解、绕过地区限制、多账号套利、来源不明中转站或违反服务条款的玩法。
       </div>
+
+      {/* 小白省心首选：首屏直给结论，v1 只露推荐项 */}
+      {s.beginnerPicks.length > 0 && (
+        <section className="mb-10">
+          <h2 className="text-xl font-bold text-ink">🙋 小白省心首选</h2>
+          <p className="mb-4 mt-1 text-sm text-ink-faint">
+            注册就能用、不绑卡，聊天和写代码都行。先从这几个试起：
+          </p>
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {s.beginnerPicks.map((o) => (
+              <BeginnerCard key={o.id} offer={o} />
+            ))}
+          </div>
+          <p className="mt-3 text-xs text-ink-faint">
+            图像 / 语音 / AI 写代码工具等更多权益陆续收录中。本站只收官方可验证的免费档，不收录任何"薅羊毛"或违规玩法。
+          </p>
+        </section>
+      )}
 
       {/* 30 秒可达：无需绑卡 + 当前有效 */}
       <section className="mb-10">
@@ -50,7 +68,7 @@ export default function HomePage() {
 
       {/* 分类入口 */}
       <section>
-        <h2 className="mb-3 text-lg font-semibold text-ink">按类别浏览</h2>
+        <h2 className="mb-3 text-lg font-semibold text-ink">按你想做的事挑</h2>
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {CATEGORIES.map((c) => (
             <Link
@@ -58,7 +76,9 @@ export default function HomePage() {
               href={c.href}
               className="rounded-xl border border-gray-200 bg-white p-4 transition hover:border-brand-300 hover:shadow-sm"
             >
-              <div className="font-medium text-ink">{CATEGORY_LABEL[c.key]}</div>
+              <div className="font-medium text-ink">
+                {c.emoji} {c.label}
+              </div>
               <div className="text-xs text-ink-faint">{c.desc}</div>
             </Link>
           ))}
