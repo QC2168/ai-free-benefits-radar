@@ -5,3 +5,10 @@
 {"date":"2026-08-27","type":"added","note":"首版收录：Google Gemini API（免费层，无需绑卡）","id":"google-gemini","evidenceUrl":"https://ai.google.dev/gemini-api/docs/pricing"}
 {"date":"2026-08-27","type":"added","note":"首版收录：Groq（高速推理免费层，OpenAI 兼容）","id":"groq","evidenceUrl":"https://console.groq.com/home"}
 {"date":"2026-08-27","type":"added","note":"首版收录：Cloudflare Workers AI（Free 计划 50+ 开源模型）","id":"cloudflare-workers-ai","evidenceUrl":"https://developers.cloudflare.com/workers-ai/platform/limits/"}
+{"date":"2026-08-31","type":"modified","note":"自动探测：SiliconFlow MaaS 平台 官方页面发生变化（状态码 200），标为待复核，待人工确认最新权益。","id":"siliconflow","evidenceUrl":"https://siliconflow.cn/pricing"}
+{"date":"2026-08-31","type":"modified","note":"自动探测：BigModel 开放平台 官方页面发生变化（状态码 200），标为待复核，待人工确认最新权益。","id":"zhipu-bigmodel","evidenceUrl":"https://open.bigmodel.cn/pricing"}
+{"date":"2026-08-31","type":"modified","note":"自动探测：百炼 Model Studio 官方页面发生变化（状态码 200），标为待复核，待人工确认最新权益。","id":"aliyun-bailian","evidenceUrl":"https://help.aliyun.com/zh/model-studio/new-free-quota"}
+{"date":"2026-08-31","type":"modified","note":"自动探测：方舟 Ark 官方页面发生变化（状态码 200），标为待复核，待人工确认最新权益。","id":"volcanork","evidenceUrl":"https://www.volcengine.com/docs/82379/1544106"}
+{"date":"2026-08-31","type":"modified","note":"自动探测：Gemini API (Google AI Studio) 官方页面发生变化（状态码 200），标为待复核，待人工确认最新权益。","id":"google-gemini","evidenceUrl":"https://ai.google.dev/gemini-api/docs/pricing"}
+{"date":"2026-08-31","type":"modified","note":"自动探测：GroqCloud LLM API 官方页面发生变化（状态码 200），标为待复核，待人工确认最新权益。","id":"groq","evidenceUrl":"https://console.groq.com/home"}
+{"date":"2026-08-31","type":"modified","note":"自动探测：Workers AI 官方页面发生变化（状态码 200），标为待复核，待人工确认最新权益。","id":"cloudflare-workers-ai","evidenceUrl":"https://developers.cloudflare.com/workers-ai/platform/limits/"}
